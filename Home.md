@@ -1,6 +1,6 @@
-Welcome to the esp32multiboard wiki!
+<This board is under development> Welcome to the esp32multiboard wiki!
 
-Based on ESP32C3 and have the following features;
+Using ESP32C3 and have the following features;
 
 
 * 4 temp measurement ports to connect DS18B20 one wire temp sensors
