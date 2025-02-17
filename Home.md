@@ -16,3 +16,5 @@ Using ESP32C3 and have the following features;
 HW adapted to +12 volt CH0 and +5V CH1 inputs but can easily be adapted by changing resistor for the voltage divider
 Python scripts for reading clients and storing measurement for long period mesurements to an InfluxDB for analysis.
 
+![03082494624b64f4fb23441bcbf1d849d47c78e862422](https://github.com/user-attachments/assets/e1cf30d5-2140-4758-a9f6-29ea05e32af1)
+
