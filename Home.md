@@ -9,7 +9,7 @@ Using ESP32C3 module with following ports and features;
 * Serial uart port
 * SPI port
 * I2C port
-* 1 port with MosFET driver
+* 1 port with MosFET driver to drive higher loads.
 * 2 Oscilloscop ports - compatible with [Bojan Jurcas's ESP 32 SW](https://www.hackster.io/news/bojan-jurca-s-esp32-oscilloscope-turns-low-cost-microcontroller-boards-into-web-connected-tools-74b3cdf95839)
 
 * All ports can of course be configured as general IO ports if needed.
