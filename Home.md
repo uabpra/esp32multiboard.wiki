@@ -23,7 +23,7 @@ Can easily be used with Homeassistant, Arduino studio, Espressif development env
 ![03082494624b64f4fb23441bcbf1d849d47c78e862422](https://github.com/user-attachments/assets/e1cf30d5-2140-4758-a9f6-29ea05e32af1)
 
 
-Multiboard equiped with 4 DS18b20 for temp measurements
+Multiboard equiped with 4 DS18b20 for temp logger
 ![m2](https://github.com/user-attachments/assets/08c36ff9-1e6b-43fc-ab2e-3b1ee0a08456)
 
 Homeassistant view
